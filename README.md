@@ -5,7 +5,7 @@ Skill Claude untuk membuat video animasi narasi (`final.mp4`) dari 99 style berb
 Alur: **pilih style (1–99) → naskah sendiri atau 5 ide topik → suara ElevenLabs atau rekaman sendiri → analisa → render final.mp4**
 
 ## Pasang
-- **Claude (claude.ai / app):** zip folder `skills/idipmotion/` lalu upload di Settings → Skills.
+- **Claude (claude.ai / app):** download [`idipmotion-skill.zip`](idipmotion-skill.zip) lalu upload di Settings → Skills.
 - **Claude Code:** salin `skills/idipmotion/` ke `~/.claude/skills/idipmotion/`.
 
 ## Dasar
